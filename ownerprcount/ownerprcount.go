@@ -5,7 +5,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/y-writings/gh-usecase/internal/validation"
+	"github.com/yororaji/gh-usecase/internal/validation"
 )
 
 const repositoryPageSize = 100

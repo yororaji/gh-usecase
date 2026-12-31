@@ -3,8 +3,8 @@ package prlist
 import (
 	"context"
 
-	"github.com/y-writings/gh-usecase/internal/githubapi"
-	"github.com/y-writings/gh-usecase/internal/validation"
+	"github.com/yororaji/gh-usecase/internal/githubapi"
+	"github.com/yororaji/gh-usecase/internal/validation"
 )
 
 func Execute(ctx context.Context, client githubapi.GraphQLClient, input Input) (Output, error) {
