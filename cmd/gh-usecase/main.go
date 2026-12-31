@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/y-writings/gh-usecase/internal/cli"
+	"github.com/yororaji/gh-usecase/internal/cli"
 )
 
 func main() {

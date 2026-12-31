@@ -50,7 +50,7 @@
 
             meta = {
               description = "Small Go CLI for GitHub repository use cases";
-              homepage = "https://github.com/y-writings/gh-usecase";
+              homepage = "https://github.com/yororaji/gh-usecase";
               license = pkgs.lib.licenses.mit;
               mainProgram = "gh-usecase";
             };

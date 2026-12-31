@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/y-writings/gh-usecase/internal/githubapi"
+	"github.com/yororaji/gh-usecase/internal/githubapi"
 )
 
 type errorGraphQLClient struct {

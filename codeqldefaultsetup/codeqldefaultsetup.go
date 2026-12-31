@@ -10,7 +10,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/y-writings/gh-usecase/internal/validation"
+	"github.com/yororaji/gh-usecase/internal/validation"
 )
 
 var allowedLanguages = map[string]struct{}{

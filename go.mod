@@ -1,4 +1,4 @@
-module github.com/y-writings/gh-usecase
+module github.com/yororaji/gh-usecase
 
 go 1.26.3
 

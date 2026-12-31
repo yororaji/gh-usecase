@@ -39,13 +39,13 @@ Commands:
 Examples:
 
 ```sh
-./gh-usecase pr-count --owner y-writings --name gh-usecase
-./gh-usecase owner-pr-count --owner y-writings
-./gh-usecase pr-list --owner y-writings --name gh-usecase --state OPEN --first 10
-./gh-usecase pr-detail --owner y-writings --name gh-usecase --number 1
-./gh-usecase repo-list --owner y-writings --first 30
-./gh-usecase codeql-default-setup --owner y-writings --repo gh-usecase --languages go
-./gh-usecase pull-request-creation-policy --owner y-writings --repo gh-usecase --policy collaborators_only
+./gh-usecase pr-count --owner yororaji --name gh-usecase
+./gh-usecase owner-pr-count --owner yororaji
+./gh-usecase pr-list --owner yororaji --name gh-usecase --state OPEN --first 10
+./gh-usecase pr-detail --owner yororaji --name gh-usecase --number 1
+./gh-usecase repo-list --owner yororaji --first 30
+./gh-usecase codeql-default-setup --owner yororaji --repo gh-usecase --languages go
+./gh-usecase pull-request-creation-policy --owner yororaji --repo gh-usecase --policy collaborators_only
 ```
 
 ## Go Package Usage
@@ -63,7 +63,7 @@ import (
 	"fmt"
 
 	"github.com/cli/go-gh/v2/pkg/api"
-	"github.com/y-writings/gh-usecase/ownerprcount"
+	"github.com/yororaji/gh-usecase/ownerprcount"
 )
 
 func main() {
@@ -72,7 +72,7 @@ func main() {
 		panic(err)
 	}
 	result, err := ownerprcount.Execute(context.Background(), client, ownerprcount.Input{
-		Owner: "y-writings",
+		Owner: "yororaji",
 	})
 	if err != nil {
 		panic(err)
@@ -125,7 +125,7 @@ import (
 	"fmt"
 
 	"github.com/cli/go-gh/v2/pkg/api"
-	"github.com/y-writings/gh-usecase/codeqldefaultsetup"
+	"github.com/yororaji/gh-usecase/codeqldefaultsetup"
 )
 
 func main() {
@@ -140,7 +140,7 @@ func main() {
 	}
 
 	result, err := codeqldefaultsetup.Reconcile(context.Background(), client, codeqldefaultsetup.Input{
-		Owner:     "y-writings",
+		Owner:     "yororaji",
 		Repo:      "gh-usecase",
 		Languages: []string{"go"},
 	})

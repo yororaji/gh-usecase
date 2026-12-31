@@ -10,15 +10,15 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/y-writings/gh-usecase/codeqldefaultsetup"
-	"github.com/y-writings/gh-usecase/internal/githubapi"
-	"github.com/y-writings/gh-usecase/internal/prcount"
-	"github.com/y-writings/gh-usecase/internal/prdetail"
-	"github.com/y-writings/gh-usecase/internal/prlist"
-	"github.com/y-writings/gh-usecase/internal/pullrequestcreationpolicy"
-	"github.com/y-writings/gh-usecase/internal/repolist"
-	"github.com/y-writings/gh-usecase/internal/validation"
-	"github.com/y-writings/gh-usecase/ownerprcount"
+	"github.com/yororaji/gh-usecase/codeqldefaultsetup"
+	"github.com/yororaji/gh-usecase/internal/githubapi"
+	"github.com/yororaji/gh-usecase/internal/prcount"
+	"github.com/yororaji/gh-usecase/internal/prdetail"
+	"github.com/yororaji/gh-usecase/internal/prlist"
+	"github.com/yororaji/gh-usecase/internal/pullrequestcreationpolicy"
+	"github.com/yororaji/gh-usecase/internal/repolist"
+	"github.com/yororaji/gh-usecase/internal/validation"
+	"github.com/yororaji/gh-usecase/ownerprcount"
 )
 
 type graphQLClientFactory func() (githubapi.GraphQLClient, error)
